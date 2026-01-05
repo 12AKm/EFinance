@@ -11,7 +11,7 @@ AppPublisherURL=https://github.com/12AKm/efinance
 AppSupportURL=https://github.com/12AKm/efinance/issues
 AppUpdatesURL=https://github.com/12AKm/efinance/releases
 AppCopyright=Copyright © 2025 AKm.AESC. Tous droits réservés.
-VersionInfoVersion=2.5.0.0
+VersionInfoVersion=2.5.7.0
 VersionInfoDescription=EFinance - Application de Gestion Financière pour Eglise
 
 ; Dossiers d'installation
@@ -21,7 +21,7 @@ DisableProgramGroupPage=yes
 
 ; Fichiers de sortie
 OutputDir=Output
-OutputBaseFilename=EFinance_v2.5.0_Setup
+OutputBaseFilename=EFinance_v2.5.7_Setup
 SetupIconFile=icon.ico
 UninstallDisplayIcon={app}\icon.ico
 
